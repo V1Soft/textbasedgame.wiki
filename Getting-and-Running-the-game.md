@@ -13,7 +13,7 @@ This game is built on Python 3.
 You must have a binary of python3 to play
 For more information, please go to [the official website](python.org)
 
-*nix variants:
+*nix variants (including OS X):
 In your terminal type "python3 textbasedgame.py" or "./textbasedgame.py"
 
 Windows: This game can be run in IDLE.
